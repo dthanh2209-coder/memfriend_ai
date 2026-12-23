@@ -27,3 +27,4 @@ replay_pid*
 
 .dart_tool/
 .flutter-plugins-dependencies
+android/app/libs/*.aar
