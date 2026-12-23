@@ -170,8 +170,8 @@ flutter pub get
 
 1. Ensure you have the native face recognition library (`vifacecore.aar`) in `android/app/libs/`
 2. Place face recognition model files:
-   - `face_detection.param` → `android/app/src/main/res/detect/`
-   - `face_recognize.param` → `android/app/src/main/res/recognize/`
+   - `face_detection.param` → `android/app/src/main/assets/detect/`
+   - `face_recognize.param` → `android/app/src/main/assets/recognize/`
 
 #### iOS (if applicable)
 
