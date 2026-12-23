@@ -116,8 +116,8 @@ lib/
 │   ├── providers/             # Database helper
 │   └── services/              # Business logic services
 │       ├── storage_service.dart
-│       ├── face_recognition_service.dart
-│       └── tts_service.dart
+│       └── face_recognition_service.dart
+│       
 └── main.dart                  # App entry point
 ```
 
@@ -131,7 +131,6 @@ The app follows a **layered architecture** pattern with GetX:
 - **Data Layer**: Local storage (SQLite, File System, SharedPreferences)
 - **Native Layer**: Camera and face recognition engine
 
-For detailed architecture documentation, see [docs/architecture_summary.md](docs/architecture_summary.md)
 
 ---
 
