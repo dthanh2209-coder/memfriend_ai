@@ -23,3 +23,9 @@
 hs_err_pid*
 replay_pid*
 *.bin
+*.aar
+
+.dart_tool/
+.flutter-plugins-dependencies
+android/app/libs/*.aar
+.DS_Store
